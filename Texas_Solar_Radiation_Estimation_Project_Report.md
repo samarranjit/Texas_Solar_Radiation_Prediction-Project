@@ -2,6 +2,7 @@
 
 **CS 4347 Project Report**
 **Team Members:** Samar Ranjit and Amul Poudel
+**Code repository:** https://github.com/samarranjit/Texas_Solar_Radiation_Prediction-Project
 
 ## 1. Abstract
 
@@ -387,10 +388,18 @@ Adding sunshine duration lowered test RMSE by 31-36% for all three models and ra
 
 ## 8. Future Steps
 
-1. Add predictors with new information, such as aerosol optical depth or precipitable water, since all nonlinear models reached the same error.
+1. Add more features as required, since all nonlinear models reached the same error with the current predictors.
 2. Validate against Texas ground-station measurements.
 
-## 9. References and Links
+## 9. Code Availability
+
+All code, the report, and the presentation are available at https://github.com/samarranjit/Texas_Solar_Radiation_Prediction-Project.
+
+The notebook `Texas_Solar_Radiation_Estimation_Code_v2.ipynb` contains the complete workflow in five sections: data download and preparation, exploratory data analysis, feature selection and the classical models, the neural network, and a summary that rebuilds every table and figure in this report from the saved results. The notebook runs from top to bottom; the ERA5 data are downloaded from the Open-Meteo Historical Weather API in its first section, and the neural network uses a GPU (CUDA or Apple MPS) when one is available.
+
+Software used: Python, pandas, NumPy, GeoPandas, Matplotlib, Seaborn, scikit-learn, XGBoost, PyTorch, and Optuna.
+
+## 10. References and Links
 
 Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (1998). *Crop evapotranspiration: Guidelines for computing crop water requirements* (FAO Irrigation and Drainage Paper No. 56). Food and Agriculture Organization of the United Nations.
 
@@ -401,5 +410,3 @@ Open-Meteo. (2026). *Historical Weather API* (Daily Parameter Definition: sunshi
 Song, Z., Cao, S., & Yang, H. (2024). An interpretable framework for modeling global solar radiation using tree-based ensemble machine learning and Shapley additive explanations methods. *Applied Energy, 364*, 123238. https://doi.org/10.1016/j.apenergy.2024.123238
 
 U.S. Census Bureau. (2024). *Cartographic boundary files - states, 1:500,000*. https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
-
-Software used: Python, pandas, NumPy, GeoPandas, Matplotlib, Seaborn, scikit-learn, XGBoost, PyTorch, and Optuna.
